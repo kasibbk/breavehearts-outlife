@@ -1,0 +1,135 @@
+/* You can add global styles to this file, and also import other style files */
+@import "~@angular/material/prebuilt-themes/indigo-pink.css";
+html, body { height: 100%; width: 100%; }
+body { 
+	font-family: Roboto, "Helvetica Neue", sans-serif;
+	background-color: white;
+	color: black;
+}
+.col1{
+	width: 8.33%;
+}
+.col2{
+	width: 16.66%;
+}
+.col3{
+	width: 25%;
+}
+.col4{
+	width: 33.33%;
+}
+.col5{
+	width: 	41.6%;
+}
+.col6{
+	width: 50%;
+}
+.col7{
+	width: 58.33%;
+}
+.col8{
+	width: 66.66%;
+}
+.col9{
+	width: 75%;
+}
+.col10{
+	width: 83.33%;
+}
+.col11{
+	width: 91.66%;
+}
+.row{
+	width: 100%;
+	margin: auto;
+}
+.flex{
+	display: flex;
+}
+.flexer{
+	flex: 1 1 auto;
+}
+.row-centered{
+	width: 100%;
+}
+.centered{
+	text-align: center;
+}
+.center{
+	display: block;
+	margin: auto;
+}
+.right{
+	text-align: right;
+}
+.left{
+	text-align: left;
+}
+
+@media screen and (min-width: 1000px){
+    .row-centered{
+        width: 80%;
+        margin-right: 10%;
+        margin-left: 10%;
+    }
+}
+@media screen and (min-width: 1500px){
+    .row-centered{
+        width: 75%;
+        margin-right: 12.5%;
+        margin-left: 12.5%;
+    }
+}
+.navbar{
+	background-color: black;
+	color: white;
+	border-radius: 0;
+}
+.logo{
+	padding-left: 10px;
+}
+.logo-text a{
+	padding-left: 10px;
+	font-family: Oswald;
+	text-decoration: none;
+	color: white;
+}
+.navbar-item, .login-btn{
+	padding: 20px;
+}
+.navbar-item a, .login-btn a{
+	text-decoration: none;
+	color: white;
+}
+.navbar-dropdown, .login-menu{
+	display: none;
+	position: absolute;
+	background-color: #f1f1f1;
+	color:black;
+	min-width: 160px;
+	box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+	border: block 2;
+	border-radius: 5px;
+	z-index: 1;
+	margin-top: 20px
+}
+.navbar-dropdown{
+	left: 0;
+	min-width: 100%;
+}
+.login-menu{
+	right:0
+}
+.navbar-dropdown-item{
+	padding: 10px;
+}
+
+.navbar-dropdown-item:hover{
+	background-color: #999;
+}
+.navbar-item:hover .navbar-dropdown {display: block;}
+.login-btn:hover .login-menu {display: block;}
+
+.carousel{
+	margin-top: 20px;
+}
